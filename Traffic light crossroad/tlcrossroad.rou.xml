@@ -1,0 +1,44 @@
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+	<vType id="car" accel="1.0" decel="3.0" length="4" maxSpeed="55.55"/>
+
+	<route id="north_to_east" edges="-E2 E1"/>
+	<route id="north_to_south" edges="-E2 E3"/>
+	<route id="north_to_west" edges="-E2 -E0"/>
+
+	<route id="east_to_north" edges="-E1 E2"/>
+	<route id="east_to_south" edges="-E1 E3"/>
+	<route id="east_to_west" edges="-E1 -E0"/>
+
+	<route id="south_to_north" edges="-E3 E2"/>
+	<route id="south_to_east" edges="-E3 E1"/>
+	<route id="south_to_west" edges="-E3 -E0"/>
+
+	<route id="west_to_north" edges="E0 E2"/>
+	<route id="west_to_east" edges="E0 E1"/>
+	<route id="west_to_south" edges="E0 E3"/>
+
+	
+	<!--
+	<flow id="north_flow" color="1,1,0" begin="1" end="300" number="50" route="north_to_south"/>
+	<flow id="north_flow2" color="1,1,0" begin="1" end="300" number="50" route="north_to_east"/>
+	<flow id="north_flow3" color="1,1,0" begin="1" end="300" number="50" route="north_to_west"/>
+
+	<flow id="east_flow" color="1,1,0" begin="1" end="300" number="50" route="east_to_north"/>
+	<flow id="east_flow2" color="1,1,0" begin="1" end="300" number="50" route="east_to_south"/>
+	<flow id="east_flow3" color="1,1,0" begin="1" end="300" number="50" route="east_to_west"/>
+
+	<flow id="south_flow" color="1,1,0" begin="1" end="300" number="50" route="south_to_north"/>
+	<flow id="south_flow2" color="1,1,0" begin="1" end="300" number="50" route="south_to_east"/>
+	<flow id="south_flow3" color="1,1,0" begin="1" end="300" number="50" route="south_to_west"/>
+
+	<flow id="west_flow" color="1,1,0" begin="1" end="300" number="50" route="west_to_north"/>
+	<flow id="west_flow2" color="1,1,0" begin="1" end="300" number="50" route="west_to_south"/>
+	<flow id="west_flow3" color="1,1,0" begin="1" end="300" number="50" route="west_to_east"/>
+
+	-->
+
+	
+
+
+</routes>
